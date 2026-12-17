@@ -1,0 +1,17 @@
+8 7
+a b
+a c
+b d
+d e
+e f
+f g
+g h
+
+8 7
+a b
+a c
+b d
+b e
+e f
+f g
+g h
